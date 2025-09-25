@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TumakovDZ2", "TumakovDZ2\TumakovDZ2.csproj", "{20987794-A78A-4B41-A403-1F549FADCC4D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileDZ2", "FileDZ2\FileDZ2.csproj", "{3E872982-A26C-4F64-9428-2DB30475F03D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{20987794-A78A-4B41-A403-1F549FADCC4D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20987794-A78A-4B41-A403-1F549FADCC4D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20987794-A78A-4B41-A403-1F549FADCC4D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20987794-A78A-4B41-A403-1F549FADCC4D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3E872982-A26C-4F64-9428-2DB30475F03D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E872982-A26C-4F64-9428-2DB30475F03D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E872982-A26C-4F64-9428-2DB30475F03D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E872982-A26C-4F64-9428-2DB30475F03D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1893FD2-1CA7-4299-8BDD-DA525A8477AA}
+	EndGlobalSection
+EndGlobal
